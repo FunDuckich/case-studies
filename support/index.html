@@ -1,0 +1,197 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><title>Экономия на поддержке</title><style>*{box-sizing:border-box}
+:root{--ink:#1a222b;--sub:#57616d;--rule:#d8dde3;--accent:#174fba;--red:#a6381a;--green:#00694b;--bluewash:#edf4ff;--a:#f6f7f9;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+body{margin:0;font-size:1rem;line-height:1.45;min-width:300px;background:white}
+button,input,textarea,select{font:inherit;color:inherit;line-height:1.35}
+button{border:none;background:none;cursor:pointer;text-align:inherit;padding:0;touch-action:manipulation}
+button:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}button:disabled{opacity:.55;cursor:default}
+button:focus-visible,summary:focus-visible{outline:3px solid #96bafa;outline-offset:3px}
+input:focus,textarea:focus,select:focus{outline:2px solid #6492e8;outline-offset:1px}
+h1,h2,p,figure,dl,dd{margin:0}h1{font-size:clamp(1.9rem,3.8vw,2.4rem);font-weight:620;letter-spacing:-.043em;line-height:1.15;text-wrap:balance}
+h2{font-size:1.15rem;letter-spacing:-.02em;font-weight:600;line-height:1.35}
+b,strong{font-weight:620}small,.sm{font-size:.875rem;line-height:1.45;color:var(--sub)}
+button svg,summary svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px;flex-shrink:0}
+[hidden]{display:none!important}
+main{width:min(842px,100% - 88px);margin:clamp(36px,8vh,108px) auto 24px}
+header,.over,.row,.foot,.dialogtop,.right,.commands,.btn,.quiet,.tools,.reset{display:flex;align-items:center}
+header,.over,.row,.foot,.dialogtop,.commands{justify-content:space-between;gap:14px}
+header{margin-bottom:26px}
+.over{margin-bottom:16px}
+.quiet,.reset{font-size:.91rem;gap:7px;min-height:36px;font-weight:500;line-height:1.3}
+.quiet{color:var(--accent)}.reset{color:var(--sub)}
+.btn{background:var(--accent);color:white;min-height:44px;font-size:1rem;border-radius:6px;padding:10px 18px;font-weight:570;justify-content:center;text-align:center;gap:9px}
+.btn:hover{background:#123d92;text-decoration:none;color:#fff}.btn:active{transform:translateY(1px)}
+.foot{border-top:1px solid var(--rule);padding-top:13px;font-size:.875rem;color:var(--sub);margin-top:30px}
+.foot span{font-size:.83rem}.foot .quiet{color:var(--sub)}
+.row{padding:9px 0}.right,.tools{gap:16px}
+.commands{padding-top:22px;gap:18px}
+details{border-top:1px solid var(--rule);margin-top:22px}
+summary{font-size:.94rem;color:var(--accent);cursor:pointer;padding:15px 0;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";display:inline-block;margin-left:10px}details[open] summary::after{content:"−"}
+details p{font-size:.95rem}details p+p{margin-top:10px}
+dialog{background:white;border:1px solid var(--rule);border-radius:12px;padding:0;color:var(--ink);max-height:92dvh;width:min(512px,96%);box-shadow:0 12px 52px #14233a23}
+dialog::backdrop{background:#16222e4a}
+dialog form{margin:0;display:flex;flex-direction:column;max-height:90dvh}
+.dialogtop{padding:19px 24px;border-bottom:1px solid var(--rule)}
+.dialogtop h2{font-size:1.32rem}
+.dialogtop button{width:30px;height:30px;text-align:center}
+.dialogbody{padding:16px 24px 24px;overflow:auto;overscroll-behavior:contain}
+dialog .commands{border-top:1px solid var(--rule);padding:15px 24px;margin-top:0}
+.dialogbody p{margin:10px 0 15px}
+.dialogbody .row{font-size:.96rem;padding:6px 0}
+input[type=number]{background:#fff;text-align:right;font-variant-numeric:tabular-nums;width:116px;border:1px solid #b8c2cd;border-radius:5px;height:40px;padding:6px 9px}
+input[type=number]::-webkit-inner-spin-button{appearance:none}
+fieldset{border:0;padding:0;margin:0}legend{border:0;padding:0;margin:0 0 10px;font-weight:600}
+input[type=checkbox]{width:17px;height:17px;margin:2px 6px 0 0;accent-color:var(--accent);vertical-align:-3px}
+figcaption{font-size:.9rem;color:var(--sub)}
+.good{color:var(--green)}.bad{color:var(--red)}.blue{color:var(--accent)}
+@media(max-width:700px){main{width:calc(100% - 44px);margin-top:30px}h1{font-size:1.83rem}header{margin-bottom:21px}.foot{margin-top:23px}.dialogbody{padding:15px 18px 22px}.dialogtop,dialog .commands{padding:13px 18px}input[type=number]{width:104px}}
+@media(max-width:460px){main{width:calc(100% - 36px);margin-top:23px}h1{font-size:1.7rem}header{gap:7px}.quiet,.reset{font-size:.885rem}.foot{gap:10px}.foot span{font-size:.81rem}h2{font-size:1.06rem}}
+@media(max-width:350px){main{width:calc(100% - 30px)}.tools,.commands{gap:10px}.btn{font-size:.93rem;padding:10px 12px}input[type=number]{width:96px}}
+@media print{button,dialog,.quiet,.reset,.step{display:none!important}main{margin:20px auto;width:95%}*{print-color-adjust:exact}}
+</style>
+<style>
+h1{font-size:clamp(1.7rem,3.8vw,2.2rem)}
+.page-top{font-size:.96rem;color:var(--sub);margin-top:7px}
+header{margin-bottom:24px;align-items:flex-start}
+.group{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;flex:1}
+#marks{display:flex;gap:12px;margin:17px 0 11px}
+.unit{height:42px;width:100%;display:block;background:#dce1e8;border-radius:2px;box-shadow:inset 0 0 0 1px #1111}
+.unit.paid{background:var(--accent)}
+.rangeHeader,.impact{border-top:1px solid var(--rule);padding-top:24px}
+.rangeHeader b{font-weight:600}.result{font-size:1.28rem;font-weight:600;letter-spacing:-.4px}
+#key{display:flex;gap:6px 20px;align-items:center;flex-wrap:wrap}
+.key span::before{content:'';display:inline-block;width:11px;height:11px;background:#dce1e8;margin-right:8px;border-radius:1px}
+.key span:first-child::before{background:var(--accent)}
+.hiring{display:flex;align-items:center;justify-content:space-between;margin:33px 0 25px;gap:16px}
+.step{display:flex;border:1px solid #b1bccb;border-radius:6px;overflow:hidden;flex-shrink:0}
+.step input[type=number]{font-size:1.2rem;text-align:center;width:66px;font-weight:570;border-radius:0;border:0;border-inline:1px solid var(--rule);height:44px}
+.step button{background:#f6f7fa;font-size:1.35rem;line-height:1;width:42px;text-align:center}
+.step button:hover{background:#e2ebfc;text-decoration:none}
+.step>*:focus-visible{outline-offset:-3px}
+.hiring .quiet{white-space:nowrap}
+.impact{display:grid;grid-template-columns:1fr .95fr;gap:38px;align-items:center}
+.num{font-size:clamp(2rem,4vw,2.75rem);font-weight:620;letter-spacing:-.04em;line-height:1.22;margin:3px 0 4px}
+.ledger .row{padding:7px 0;font-size:1rem}
+.ledger .row strong{white-space:nowrap;font-weight:550}
+#effectLabel{font-weight:550}
+.afterword{font-size:.94rem;color:var(--sub);line-height:1.4}
+td,th{text-align:right;font-size:.95rem;font-weight:400;padding:8px 0;border-bottom:1px solid var(--rule)}
+td:first-child,th:first-child{text-align:left}
+table{width:100%;border-spacing:0;border-collapse:collapse}
+th{font-size:.875rem;color:var(--sub)}.dialogbody .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair label{display:flex;flex-direction:column;gap:7px;font-size:.91rem}
+.pair input[type=number]{width:100%;text-align:left}.dialogbody h2{margin:18px 0 10px;font-size:1rem;font-weight:600}
+#details{margin-top:25px}#details .row{border-bottom:1px solid var(--rule)}
+#details .row:last-child{border:0}#details .row b{white-space:nowrap}
+#details[open] p{font-size:.95rem;margin-top:12px}
+.foot{margin-top:4px}.numbers{min-width:0} .leftText{max-width:470px}
+@media(min-width:950px) and (min-height:850px){main{margin-top:10vh}}
+@media(max-width:700px){header{flex-wrap:wrap;gap:9px;margin-bottom:16px}.page-top{font-size:.94rem}.hiring{align-items:flex-start;flex-direction:column;gap:12px;margin:24px 0 22px}.impact{gap:14px;grid-template-columns:1fr}.ledger .row{padding:5px 0}.rangeHeader,.impact{padding-top:18px}#marks{gap:7px;margin:13px 0 8px}.group{gap:3px}#key{gap:4px 15px}.unit{height:34px}.result{font-size:1.15rem}#details{margin-top:16px}.ledger .row{font-size:.96rem}th,td{font-size:.875rem}.foot span{max-width:46%}.numbers{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.num{font-size:2rem}#effectLabel{font-size:.91rem}.afterword{font-size:.94rem}.step input[type=number]{width:61px}}
+@media(max-width:385px){.hiring .right{gap:10px}.step input[type=number]{width:48px}.step button{width:38px}.hiring .quiet{font-size:.86rem}#key{gap:3px 10px}.unit{height:31px}}
+</style></head>
+<body><main>
+<header><div class="leftText"><h1>Экономия на поддержке</h1><p class="page-top">Клиенты сами видят статус выплаты в приложении</p></div>
+<button id="edit" class="quiet" data-icon="tune">Изменить расчёт</button></header>
+<section class="rangeHeader">
+<div id="delta" class="result"></div>
+<div id="capacity" class="page-top"></div><figure><div id="marks" aria-hidden="true"></div><figcaption class="key" id="key"></figcaption></figure>
+</section>
+<div class="hiring">
+<h2 id="hireQ">Сколько операторов планировали нанять?</h2>
+<div class="right"><div class="step"><button id="minus" aria-label="На одну вакансию меньше">−</button><input id="hire" aria-labelledby="hireQ" type="number" inputmode="numeric" min="0" max="9999" step="1" value="8"><button id="plus" aria-label="На одну вакансию больше">+</button></div><button id="flip" class="quiet">Без найма</button></div></div>
+<section class="impact" aria-live="polite">
+<div><div class="numbers"><div id="effectLabel"></div><div class="num" id="total"></div></div><div class="afterword" id="why"></div></div>
+<div class="ledger"><div class="row"><span id="removed"></span><strong id="gross"></strong></div><div class="row"><span>Поддержка сервиса</span><strong id="expense"></strong></div></div>
+</section>
+<details id="details"><summary>Как получились эти цифры</summary><div id="breakdown"></div></details>
+<footer class="foot"><span>Данные для примера</span><div class="tools"><button id="reset" data-icon="undo" class="reset">Сбросить</button><button id="save" class="quiet" aria-label="Скачать расчёт" title="Скачать расчёт" data-icon="download"></button></div></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dtitle"><form id="form"><div class="dialogtop"><h2 id="dtitle">Параметры расчёта</h2><button type="button" aria-label="Закрыть" data-close data-icon="close"></button></div>
+<div class="dialogbody" id="fields"></div>
+<div class="commands"><button type="button" id="defaults" class="reset">Исходные значения</button><button class="btn" type="submit">Применить</button></div>
+</form></dialog>
+
+<script>'use strict';
+const $=s=>document.getElementById(s);
+const plural=(v,one,few,many)=>v%1?few: v%100>=11&&v%100<=14?many:v%10==1?one:v%10>=2&&v%10<=4?few:many;
+const fmt=(n,d=1)=>Number(n.toFixed(d)).toLocaleString('ru-RU',{maximumFractionDigits:d}).replace(/(?<=\d)(?=(\d{3})($|,))/g,'\u00a0').replace('-','−');
+const eur=n=>fmt(n,0)+' €';
+const icons={undo:'<path d="M3 5v6h6M3 11a9 9 0 1 1 2.4 7"/>',close:'<path d="m6 6 12 12M18 6 6 18"/>',tune:'<path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>',check:'<path d="m4 12 5 5L20 6"/>',pencil:'<path d="m14 5 5 5m-16 11 5-1 13-13-5-5L3 15z"/>'};
+const ic=name=>`<svg aria-hidden="true" viewBox="0 0 24 24">${icons[name]}</svg>`;
+document.querySelectorAll('[data-icon]').forEach(x=>x.insertAdjacentHTML('afterbegin',ic(x.dataset.icon)));
+function download(file,t){
+ let a=document.createElement('a'),u=URL.createObjectURL(new Blob(['\ufeff',t],{type:'text/plain;charset=utf-8'}));a.href=u;a.download=file;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)
+}
+document.querySelectorAll('dialog').forEach(e=>{
+ e.querySelector('[data-close]').onclick=()=>e.close();
+ e.addEventListener('click',ev=>{if(ev.target===e){let r=e.getBoundingClientRect();if(ev.clientX<r.x||ev.clientX>r.right||ev.clientY<r.y||ev.clientY>r.bottom)e.close()}})
+});
+
+const vals={volume:400000,before:200,after:120,oldTime:6,newTime:7,hours:96,salary:2200,cost:5600,investment:48000,scope:100,extra:0};
+let a={...vals},plan=8,lastPlan=8,qa=true;
+const hrs=x=>fmt(x,2)+' '+plural(+x.toFixed(2),'час','часа','часов');
+function calc(){
+ let old=a.volume*a.before*a.oldTime/60000;
+ let now=old*(1-a.scope/100)+a.volume*a.after*a.newTime*a.scope/6000000+a.extra;
+ let delta=+(old-now).toFixed(7),count=Math.max(0,Math.floor(delta/a.hours+1e-8)),slots=qa?Math.min(plan,count):0,net=slots*a.salary-a.cost;
+ let pay=net>0?Math.ceil(a.investment/net*10-1e-8)/10:null;
+ return {old,now,delta,count,slots,net,pay}
+}
+function draw(){
+ const {old,now,delta,count,slots,net,pay}=calc();
+ $('delta').textContent=delta>0?'Освободится '+hrs(delta)+' в месяц':delta<0?'Понадобится ещё '+hrs(-delta)+' в месяц':'Количество часов не изменится';
+ $('capacity').textContent=count?'В пересчёте на полные ставки это нагрузка '+fmt(count)+' '+plural(count,'оператора','операторов','операторов')+'.':'';
+ const bars=Math.min(50,count);
+ $('marks').innerHTML=Array.from({length:Math.ceil(bars/5)},(_,g)=>{
+ let n=Math.min(5,bars-g*5);
+ return `<div class="group" style="flex:${n};grid-template-columns:repeat(${n},1fr)">${Array.from({length:n},(_,j)=>{
+ let part=Math.max(0,Math.min(1,slots*bars/count-(g*5+j)));return `<i class="unit ${part===1?'paid':''}" ${part>0&&part<1?'style="background:linear-gradient(to right,#174fba '+(part*100)+'%,#dce1e8 '+(part*100)+'%)"':''}></i>`
+ }).join('')}</div>`
+ }).join('');
+ $('marks').hidden=bars===0;
+ $('key').innerHTML=count?`<span>Из плана найма можно убрать ${slots} ${plural(slots,'вакансию','вакансии','вакансий')}</span><span>Для других задач останется ${hrs(delta-slots*a.hours)}</span>`:'При таком объёме работы сократить план найма не получится.';
+ $('minus').disabled=plan===0;$('plus').disabled=plan===9999;
+ $('flip').textContent=plan===0?'Вернуть '+lastPlan:'Без найма';
+ $('effectLabel').textContent=!qa?'Проверка качества':net<0?'Расходы в месяц':net>0?'Экономия в месяц':'Эффект за месяц';
+ $('total').textContent=qa?eur(net):'Пауза';$('total').className='num '+(!qa||net<0?'bad':net>0?'blue':'');
+ $('why').textContent=!qa?'Качество снизилось. Пока сохраняем все вакансии.':net<=0?plan===0?'Расходов на найм и так не было.':net===0?'Экономия покрывает только расходы на сервис.':'Расходы на сервис не окупаются.':a.investment?eur(a.investment)+' окупятся за '+fmt(pay)+' '+plural(pay,'месяц','месяца','месяцев')+'.':'Разовых затрат нет.';
+ $('removed').textContent=slots?slots+' × '+eur(a.salary)+' за месяц':'Экономия на найме';
+ $('gross').textContent=(slots*a.salary?'+':'')+eur(slots*a.salary);
+ $('expense').textContent=eur(-a.cost);
+ $('breakdown').innerHTML=`<div class="row"><span>Заявок на вывод за месяц</span><b>${fmt(a.volume,0)}</b></div>
+ <table><thead><tr><th>На 1 000 заявок</th><th>До</th><th>В пилоте</th></tr></thead><tbody><tr><td>Обращений</td><td>${fmt(a.before)}</td><td>${fmt(a.after)}</td></tr><tr><td>Минут на обращение</td><td>${fmt(a.oldTime)}</td><td>${fmt(a.newTime)}</td></tr><tr><td>Время операторов</td><td>${fmt(a.before*a.oldTime/60,2)} ч</td><td>${fmt(a.after*a.newTime/60,2)} ч</td></tr></tbody></table>
+ <p>Охват составляет ${a.scope} %. Дополнительные проверки занимают ${fmt(a.extra)} ч в месяц. Суммарная нагрузка меняется с ${fmt(old,2)} до ${fmt(now,2)} ч.</p>
+ <p>Один оператор работает с клиентами ${a.hours} ч в месяц. ${delta>=0?'Освободившегося времени хватает на '+count+' '+plural(count,'полную ставку','полные ставки','полных ставок')+'.':'Свободного времени не появилось.'} Учитываем только запланированные вакансии там, где совпадают язык и смена. Остальные часы пригодятся для очередей и пиковых нагрузок.</p>
+ <p>Вложения в запуск составляют ${eur(a.investment)}. Окупаемость считаем с месяца, когда отказываемся от найма.</p>`;
+}
+function setPlan(v,show=true){
+ plan=Math.max(0,Math.min(9999,Math.floor(Number(v)||0)));if(plan>0)lastPlan=plan;
+ if(show)$('hire').value=plan;draw()
+}
+$('plus').onclick=()=>setPlan(plan+1);$('minus').onclick=()=>setPlan(plan-1);
+$('hire').oninput=e=>setPlan(e.target.value,false);$('hire').onchange=()=>setPlan(plan);$('hire').onblur=()=>setPlan(plan);
+$('flip').onclick=()=>setPlan(plan===0?lastPlan:0);
+$('reset').onclick=()=>{a={...vals};qa=true;setPlan(8);$('details').open=false};
+function fields(d,ok){
+ const number=(k,l,max=1000000,min=0,step=1)=>`<label class="row">${l}<input type="number" required id="f${k}" value="${d[k]}" min="${min}" max="${max}" step="${step}"></label>`;
+ $('fields').innerHTML=number('volume','Заявок на вывод за месяц',1e8,1)+'<h2>Обращений на 1 000 заявок</h2><div class="pair">'+number('before','До',9999)+number('after','В пилоте',9999)+'</div><h2>Минут на обращение</h2><div class="pair">'+number('oldTime','До',300,0.1,0.1)+number('newTime','В пилоте',300,0.1,0.1)+'</div><h2>Расходы в евро</h2>'+number('salary','На оператора в месяц')+number('cost','На сервис в месяц')+number('investment','На внедрение',1e8)+'<details><summary>Охват и качество</summary>'+number('hours','Часов на ставку',250,1)+number('scope','Охват, %',100)+number('extra','Проверки, ч в месяц')+`<p><label><input id="fqa" type="checkbox" ${ok?'checked':''}>Число жалоб и повторов не выросло, сроки ответа соблюдены</label></p></details>`
+}
+$('edit').onclick=()=>{fields(a,qa);$('dialog').showModal()};
+$('defaults').onclick=()=>fields(vals,true);
+$('form').onsubmit=e=>{e.preventDefault();Object.keys(a).forEach(k=>a[k]=Number($('f'+k).value));qa=$('fqa').checked;draw();$('dialog').close()};
+$('save').onclick=()=>{const m=calc();download('support.txt',`Условный расчёт за месяц
+Заявки · ${fmt(a.volume)}
+Обращений на 1 000 заявок · до ${a.before} по ${a.oldTime} мин, в пилоте ${a.after} по ${a.newTime} мин
+Охват · ${a.scope} %. Проверки · ${a.extra} ч
+Часы до и после · ${fmt(m.old,2)} и ${fmt(m.now,2)}
+Часов на ставку · ${a.hours}
+План найма под подходящие смены · ${plan}
+Вакансий можно снять · ${m.slots}
+На сотрудника · ${eur(a.salary)}
+Сервис · ${eur(a.cost)}
+Внедрение · ${eur(a.investment)}
+Эффект · ${$('total').textContent}
+${$('why').textContent}`)};
+draw()
+</script>
+</body></html>
